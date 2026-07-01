@@ -194,6 +194,6 @@ frontend_min_size         = 1
 frontend_max_size         = 3
 
 # Scaling
-scale_out_target_value = 80
+scale_out_target_value = 81
 
 }
